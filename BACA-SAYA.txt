@@ -1,0 +1,9 @@
+Tur Perumahan Demo
+
+How to open: extract the zip, then double-click index.html (Chrome, Edge, or Safari).
+It works offline. Keep all files together in the same folder.
+To put it online, upload all files to your web host.
+
+Cara membuka: ekstrak zip, lalu klik dua kali index.html. Bisa dibuka tanpa internet.
+
+All names, prices, sizes and availability are demo data.
